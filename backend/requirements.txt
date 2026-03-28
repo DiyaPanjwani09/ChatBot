@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai
+python-dotenv
+faiss-cpu
+numpy
+pydantic
+python-multipart
+google-generativeai
